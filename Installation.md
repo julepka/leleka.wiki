@@ -8,4 +8,4 @@ If you have any troubles with the first or the second steps see the following li
 - [Download Node.js from official website](https://nodejs.org/download/)
 - [npm installation guide](https://docs.npmjs.com/getting-started/installing-node)
 
-[<- Go Back](https://github.com/julepka/leleka/wiki)
+[< Go Back](https://github.com/julepka/leleka/wiki)
