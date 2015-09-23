@@ -1,5 +1,7 @@
 ![Picture](https://raw.githubusercontent.com/julepka/leleka/master/examples/diagram.png)
 
+[Image full size](https://raw.githubusercontent.com/julepka/leleka/master/examples/diagram.png)
+
 This application is written in JavaScript, HTML and CSS and it uses Express.js framework of Node.js. It uses PayPal Classic API.
 To start an application you need to run `node server.js` in application folder. Some files of the project are not needed for application to work. Application files are:
 - server.js
