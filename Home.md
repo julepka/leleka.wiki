@@ -12,11 +12,11 @@ GNU GPL v3 License.
 
 #### Content
 
-* [Installation](#installation)
-* [User Guide](#userguide)
-* [Code Description](#codedescription)
-* [Finding Bugs](#findingbugs)
-* [Related Resources](#relatedresources)
+* [Installation](https://github.com/julepka/leleka/wiki/Installation)
+* [User Guide](https://github.com/julepka/leleka/wiki/User_Guide)
+* [Code Description](https://github.com/julepka/leleka/wiki/Code_Description)
+* [Finding Bugs](https://github.com/julepka/leleka/wiki/Finding_Bugs)
+* [Related Resources](https://github.com/julepka/leleka/wiki/Related_Resources)
 
 #### Screenshot 
 
