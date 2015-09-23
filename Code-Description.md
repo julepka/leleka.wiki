@@ -1,3 +1,5 @@
+![Picture](https://github.com/julepka/leleka/blob/master/examples/diagram.png)
+
 This application is written in JavaScript, HTML and CSS and it uses Express.js framework of Node.js. It uses PayPal Classic API.
 To start an application you need to run `node server.js` in application folder. Some files of the project are not needed for application to work. Application files are:
 - server.js
@@ -23,8 +25,6 @@ Input data is coming from *index.html*. As a result user gets .csv file that is 
   * [Algorithm](#algorithm)
   * [Implementation](#implementation)
   * [Example](#example2)
-
-![Picture](https://github.com/julepka/leleka/blob/master/examples/diagram.png)
 
 ### <a name="serverjs"></a>server.js
 
