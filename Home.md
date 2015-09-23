@@ -1,4 +1,4 @@
-### leleka - PayPal Transactions Processing
+#### leleka - PayPal Transactions Processing
 
 This project allows you to get your PayPal transactions easier than using a website. The main feature is that you can filter currency conversion transactions. Just launch the server and use simple web-interface. Enter your information and get .csv file as a result. It uses SSL to protect your data.
 
@@ -10,7 +10,7 @@ This project was inspires by [Leleka Foundation](http://leleka.care/), charitabl
 
 GNU GPL v3 License.
 
-### Content
+#### Content
 
 * [Installation](#installation)
 * [User Guide](#userguide)
@@ -18,6 +18,6 @@ GNU GPL v3 License.
 * [Finding Bugs](#findingbugs)
 * [Related Resources](#relatedresources)
 
-### Screenshot 
+#### Screenshot 
 
 ![Picture](https://github.com/julepka/leleka/blob/master/examples/app_screenshot.png)
