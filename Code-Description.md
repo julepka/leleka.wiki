@@ -10,8 +10,6 @@ To start an application you need to run `node server.js` in application folder. 
 
 Input data is coming from *index.html*. As a result user gets .csv file that is downloaded automatically.
 
-![Picture](https://github.com/julepka/leleka/blob/master/examples/diagram.png)
-
 ### Content
 
 * [server.js](#serverjs)
@@ -25,6 +23,8 @@ Input data is coming from *index.html*. As a result user gets .csv file that is 
   * [Algorithm](#algorithm)
   * [Implementation](#implementation)
   * [Example](#example2)
+
+![Picture](https://github.com/julepka/leleka/blob/master/examples/diagram.png)
 
 ### <a name="serverjs"></a>server.js
 
